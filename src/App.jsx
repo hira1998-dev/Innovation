@@ -1,11 +1,11 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Layout from "./Components/Layout";
+import Layout from "./Components/layout";
 import Home from "./pages/Home";
 import Products from "./pages/Products";
 import Product from "./pages/Product";
 import Cart from "./pages/Cart";
 import Checkout from "./pages/Checkout";
-import { CartProvider } from "./contexts/CartContext";
+import { CartProvider } from "./contexts/CartContext.jsx";
 
 export default function App() {
 	return (
