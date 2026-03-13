@@ -1,0 +1,50 @@
+:root{
+  --bg: #0f1724;
+  --card: #0b1220;
+  --muted: #94a3b8;
+  --accent: #7c5cff;
+  --accent-2: #38bdf8;
+  --surface: #111827;
+  --text: #e6eef8;
+  --radius: 10px;
+  --container-width: 1200px;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color-scheme: dark;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  background: linear-gradient(180deg,#071022 0%, #0b1220 100%);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  min-width:320px;
+  font-size:16px;
+}
+
+a{color:var(--accent); text-decoration:none; font-weight:600}
+a:hover{color:var(--accent-2)}
+
+button{
+  appearance:none;
+  border:0;
+  background:linear-gradient(90deg,var(--accent), #5b7bff);
+  color:white;
+  padding:0.6rem 1rem;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+  box-shadow: 0 6px 18px rgba(92,79,255,0.12);
+}
+button.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text)}
+
+@media (prefers-color-scheme: light){
+  :root{--bg:#f7fafc; --card:#ffffff; --text:#0b1220}
+  body{background:var(--bg)}
+}
+
+/* utility container */
+.container{max-width:var(--container-width);margin:0 auto;padding:24px}
+
