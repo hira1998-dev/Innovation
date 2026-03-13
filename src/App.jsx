@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Layout from "./Components/Layout.jsx";
 import Home from "./pages/Home";
 import Products from "./pages/Products";
-import Product from "./pages/Product";
+import Product from "./pages/product";
 import Cart from "./pages/Cart";
 import Checkout from "./pages/Checkout";
 import { CartProvider } from "./contexts/CartContext.jsx";
