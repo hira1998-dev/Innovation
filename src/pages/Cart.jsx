@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { CartContext } from "../contexts/CartContext";
+import { CartContext } from "../contexts/CartContext.js";
 import { Link, useNavigate } from "react-router-dom";
 import "./cart.css";
 

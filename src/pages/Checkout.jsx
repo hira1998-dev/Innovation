@@ -1,5 +1,5 @@
 import { useContext, useState } from "react";
-import { CartContext } from "../contexts/CartContext";
+import { CartContext } from "../contexts/CartContext.js";
 import { useNavigate } from "react-router-dom";
 
 export default function Checkout() {

@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { products } from "../data/products";
 import { useContext } from "react";
-import { CartContext } from "../contexts/CartContext";
+import { CartContext } from "../contexts/CartContext.js";
 import "./product.css";
 
 export default function Products() {
